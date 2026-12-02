@@ -1,5 +1,10 @@
-# PMO website
+# PMO Trading — website
 
-Static front-end for the PMO indicator suite. Pages: home, proof, access (crypto payment), account, dashboard, brand guide.
+Early-alpha homepage for the PMO indicator suite.
 
-Backend (accounts, payments, TradingView access) not connected yet — forms are front-end only.
+- `index.html` — the whole page: markup, styles and a small script, no framework or runtime.
+- `favicon.svg` — the PMO stamp.
+
+Working now: the candle-to-logo animation (with pause), and the Vision menu (Standard, Red-green, Blue-yellow, Monochrome), which recolours the page and is remembered in the browser. All other links are placeholders.
+
+Generated from `tools/homepage.py` in the design workspace.
